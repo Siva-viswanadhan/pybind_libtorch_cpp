@@ -1,0 +1,30 @@
+# Python environments
+env/
+venv/
+.venv/
+myenv/
+
+# CMake build directories
+build/
+**/build/
+cmake-build-*/
+
+# LibTorch dependencies
+c++/lib/libtorch/
+c++/lib/libtorch-*.zip
+
+# OpenCV dependency
+c++/opencv/
+
+# Compiled files
+*.o
+*.so
+*.out
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+
+libtorch-shared-with-deps-*.zip
